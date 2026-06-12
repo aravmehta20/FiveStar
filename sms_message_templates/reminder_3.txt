@@ -1,0 +1,3 @@
+Hi {first_name}, last reminder from {business_name}. If you had a good experience, we'd be grateful for a quick review: {review_link}
+
+Reply STOP to opt out.

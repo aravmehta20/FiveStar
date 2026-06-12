@@ -1,0 +1,3 @@
+Hi {first_name}, just following up from {business_name}. Your feedback really helps us improve and helps other customers find us: {review_link}
+
+Reply STOP to opt out.

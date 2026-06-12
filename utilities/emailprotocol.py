@@ -11,7 +11,7 @@ def sendEmail(subject, body, TO_EMAIL):
     msg["From"] = GMAIL_ADDRESS
     msg["To"] = TO_EMAIL
     msg["Subject"] = subject
-    msg.attach(MIMEText(body, "plain"))
+    msg.attach(MIMEText(body, "html"))
 
     # SEND EMAIL
     try:
